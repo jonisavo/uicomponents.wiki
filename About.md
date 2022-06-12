@@ -39,3 +39,44 @@ container.Add(new MyComponent());
 
 UIComponents are just VisualElements with some additional code in their
 constructor for loading assets automatically.
+
+# Installation
+
+### With [OpenUPM](https://openupm.com/packages/io.savolainen.uicomponents/) (recommended)
+
+```shell
+openupm add io.savolainen.uicomponents
+```
+
+Alternatively, merge this snippet to your `Packages/manifest.json` file:
+
+```json
+{
+    "scopedRegistries": [
+        {
+            "name": "package.openupm.com",
+            "url": "https://package.openupm.com",
+            "scopes": [
+                "io.savolainen.uicomponents"
+            ]
+        }
+    ],
+    "dependencies": {
+        "io.savolainen.uicomponents": "x.y.z"
+    }
+}
+```
+
+Where `x.y.z` is the current version
+
+### With Git
+
+Add this under `dependencies` in your `Packages/manifest.json` file:
+
+```
+"io.savolainen.uicomponents": "https://github.com/jonisavo/uicomponents.git#upm/vx.y.z"
+```
+
+Where `x.y.z` is the current version.
+
+To update, change `upm/vx.y.z` to point to the latest version.
