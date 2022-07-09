@@ -20,7 +20,7 @@ public class UIComponentWithOverriddenLayout : UIComponentWithLayout
 }
 ```
 
-### StylesheetAttribute
+# StylesheetAttribute
 
 `[Stylesheet]` allows specifying paths to USS files. The files will be
 loaded automatically. Unlike `[Layout]`, multiple `[Stylesheet]`
@@ -42,7 +42,7 @@ Stylesheets will be applied to `ChildComponent` in the following order:
 
 This means that child components can override styles from their parents.
 
-### RootClassAttribute
+# RootClassAttribute
 
 `[RootClass]` allows specifying the name of a class that will be added
 to the root element of the UIComponent.
